@@ -1,0 +1,104 @@
+/* Font (SF Pro fallback) */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", sans-serif;
+    background: #f5f1ea;
+    margin: 0;
+    padding: 0;
+    color: #3e3e3e;
+}
+
+/* Main container */
+.container {
+    width: 60%;
+    margin: 50px auto;
+    background: #fffaf4;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 600;
+    color: #5a4a42;
+}
+
+/* Forms */
+.form, .filter {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+/* Inputs */
+input, select {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #e0d6cc;
+    border-radius: 8px;
+    background: #fffdf9;
+    font-size: 14px;
+}
+
+/* Buttons */
+button {
+    padding: 10px 16px;
+    border: none;
+    background: #d6bfa9;
+    color: #3e3e3e;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #c9ae95;
+}
+
+/* Total text */
+h2 {
+    margin-top: 20px;
+    color: #6b5c54;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Table header */
+th {
+    background: #e8d8c3;
+    color: #5a4a42;
+    padding: 12px;
+}
+
+/* Table cells */
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+/* Row hover */
+tr:hover {
+    background: #f3ebe3;
+}
+
+/* Delete button */
+.delete {
+    color: #b85c5c;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.delete:hover {
+    text-decoration: underline;
+}
